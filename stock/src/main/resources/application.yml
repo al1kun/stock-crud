@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stockdb
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate.format_sql: true
+    open-in-view: false
+
+app:
+  jwt:
+    secret: "e548b5b7b8082c02480eb25871dcf5c84660772bfb0a168a54281fc3bbbdbdac"
+    expirationMinutes: 120

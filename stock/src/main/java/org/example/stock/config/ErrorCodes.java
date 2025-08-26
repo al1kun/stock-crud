@@ -1,0 +1,5 @@
+package org.example.stock.config;
+
+public enum ErrorCodes {
+    VALIDATION_ERROR, NOT_FOUND, CONFLICT, FORBIDDEN, UNAUTHORIZED, BAD_REQUEST, INTERNAL_ERROR, RULE_VIOLATION
+}
